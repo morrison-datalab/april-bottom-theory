@@ -10,7 +10,7 @@ Based on 10 years of SPY data (2015-2026):
 - **82%** probability of profit within 6 months
 - **82%** probability of profit within 12 months
 
-The only losing year at 12 months was 2022 — a historic rate hike cycle widely considered an anomaly.
+The two losing years at 12 months were 2019 and 2022 — both driven by significant macroeconomic headwinds (trade war fears and historic rate hikes respectively)
 
 ## Chart
 ![SPY April Bottom Returns](data/april_bottom_returns.png)
