@@ -24,10 +24,7 @@ The two losing years were 2019 and 2022 — driven by trade war uncertainty and 
 - Measured returns at 3, 6, and 12 months from that entry point
 - Calculated win rate, average return, and median return as central tendency measures
 
-## Tech Stack
-- Python
-- SQLite (data storage)
-- pandas, yfinance, matplotlib
+
 
 ## Conclusion
 Historically, the March 15 - April 15 window has been a reliable entry point for SPY with an 82-91% win rate depending on holding period. The data suggests this seasonal pattern represents a consistent buying opportunity, with median returns ranging from 6% at 3 months to over 16% at 12 months.
